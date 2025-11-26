@@ -19,7 +19,7 @@ The OAuth consent screen controls what end-users see when your app requests perm
 * Fill in required fields:
   * App name — how users see your app.
   * User support email — contact email shown to users.
-  * App logo — 1:1 square PNG recommended (at least 128×128). Keep file size small (<1 MB).
+  * App logo — 1:1 square PNG recommended (at least 128×128). Keep file size small (<1 MB). This is required for publishing (production) and verification when using restricted scopes. Leave it blank for testing purposes.
   * App domain and Authorized domains — add your real domain (e.g., example.com) if you have one. This is required for publishing (production) and verification when using restricted scopes. Leave it blank for testing purposes.
   * Developer contact information — one or more emails to receive important notices.
   * Scopes: For read/write Sheets operations, add: `https://www.googleapis.com/auth/spreadsheets`
